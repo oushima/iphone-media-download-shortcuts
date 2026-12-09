@@ -1,0 +1,92 @@
+# OS and editor files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+.history/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.local
+*.local.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+.netrc
+.npmrc
+.pypirc
+credentials.json
+secrets.json
+cookies.txt
+cookies*.json
+*.har
+
+# Builds and dependency caches
+.DerivedData/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.build/
+build/
+dist/
+release/
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local test and download artifacts
+scratch/
+tmp/
+temp/
+output/
+logs/
+receipts/
+screenshots/
+recordings/
+downloads/
+*.log
+*.tmp
+*.part
+*.sqlite*
+*.db
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.webm
+*.mkv
+*.xcresult
+*.xcarchive
+*.logarchive
+*.wflow
+*.aea
+*.aa
+
+# Keep only the reviewed distribution files.
+*.shortcut
+!/shortcuts/Instagram Media Download.shortcut
+!/shortcuts/Reddit Media Download.shortcut
+!/shortcuts/Safari Media Download.shortcut
+!/shortcuts/Threads Media Download.shortcut
+!/shortcuts/TikTok Media Download.shortcut
+!/shortcuts/X Video Download.shortcut
+!/shortcuts/YouTube M4A Download.shortcut
+!/shortcuts/YouTube MP4 Download.shortcut
