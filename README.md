@@ -1,6 +1,6 @@
-<img src="assets/media.svg" width="88" align="right" alt="">
-
 # iPhone Media Download Shortcuts
+
+<img src="assets/shortcuts.png" width="64" align="right" alt="">
 
 Copy a link and tap a shortcut to save pictures and videos to **Photos**. For audio only, choose **YouTube M4A**. Your track goes to **Files → On My iPhone → Downloads**.
 
