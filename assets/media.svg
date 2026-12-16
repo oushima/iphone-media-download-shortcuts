@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="sky" x2="0.25" y2="1">
+      <stop stop-color="#5935dc"/>
+      <stop offset=".6" stop-color="#ed66aa"/>
+      <stop offset="1" stop-color="#ffbf70"/>
+    </linearGradient>
+    <linearGradient id="film" x2=".8" y2="1">
+      <stop stop-color="#41e7e2"/>
+      <stop offset="1" stop-color="#0868ce"/>
+    </linearGradient>
+    <linearGradient id="tray" x2=".25" y2="1">
+      <stop stop-color="#302876"/>
+      <stop offset="1" stop-color="#141337"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(-14 52 54)">
+    <rect x="14" y="12" width="79" height="77" rx="15" fill="url(#sky)"/>
+    <circle cx="36" cy="33" r="10" fill="#fff5be"/>
+    <path d="M14 64 34 49Q38 46 42 49L53 57 74 40Q78 37 82 40L93 49V76H14Z" fill="#6523a7"/>
+  </g>
+  <g transform="rotate(13 81 60)">
+    <rect x="48" y="25" width="68" height="68" rx="14" fill="url(#film)"/>
+    <path d="M75 41Q72 39 72 43V63Q72 67 75 65L92 55Q95 53 92 51Z" fill="white"/>
+  </g>
+  <path d="M9 73Q8 65 17 65H111Q120 65 119 73L114 105Q112 119 98 119H30Q16 119 14 105Z" fill="url(#tray)" stroke="#b3a4ff" stroke-width="2"/>
+  <path d="M64 77V99M54 90 64 100 74 90M49 108H79" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,25 +1,29 @@
-# Shortcuts Desu Yo!
+<img src="assets/media.svg" width="88" align="right" alt="">
 
-Copy a link, tap Play in Shortcuts, and save the media. Photos and videos go to **Photos** by default. YouTube audio goes to **Files → On My iPhone → Downloads**. Each download shortcut has a **Download location** field you can edit.
+# iPhone Media Download Shortcuts
 
-**Requires iOS 27 or later and the full version of a-Shell 2.4.0 or later.** Get [a-Shell on the App Store](https://apps.apple.com/us/app/a-shell/id1473805438). [a-Shell mini on the App Store](https://apps.apple.com/us/app/a-shell-mini/id1543537943) is listed for reference. These shortcuts currently require the full app.
+Copy a link and tap a shortcut to save pictures and videos to **Photos**. For audio only, choose **YouTube M4A**. Your track goes to **Files → On My iPhone → Downloads**.
 
-## Setup
+Requires **iOS 27+** and **[a-Shell 2.4.0+](https://apps.apple.com/us/app/a-shell/id1473805438)** (full version only).
 
-1. Download the shortcut files you want, open them on your iPhone, and tap **Add Shortcut**. Keep the original names if you use the Safari helper.
-2. Copy a post or video link and run its shortcut. If a-Shell asks for a folder on the first run, choose **On My iPhone → Downloads**. Allow the Photos save when prompted. Later downloads can run in the background.
+| Get the shortcut | What you can save |
+| :--- | :--- |
+| [YouTube MP4](shortcuts/YouTube%20MP4%20Download.shortcut?raw=1) | Video with sound |
+| [YouTube M4A](shortcuts/YouTube%20M4A%20Download.shortcut?raw=1) | Original AAC audio without the video |
+| [Instagram](shortcuts/Instagram%20Media%20Download.shortcut?raw=1) | Posts, reels, carousels, profile photos and available stories or highlights |
+| [Reddit](shortcuts/Reddit%20Media%20Download.shortcut?raw=1) | Videos, images and galleries |
+| [TikTok](shortcuts/TikTok%20Media%20Download.shortcut?raw=1) | Videos and photo slideshows |
+| [Threads](shortcuts/Threads%20Media%20Download.shortcut?raw=1) | Photos and videos from a post |
+| [X](shortcuts/X%20Video%20Download.shortcut?raw=1) | Photos and videos, or one clip from a numbered video link |
 
-## Pick a shortcut
+## Your first download
 
-| Shortcut | Use it for |
-| --- | --- |
-| [YouTube M4A Download](shortcuts/YouTube%20M4A%20Download.shortcut?raw=1) | Save the original AAC audio as an M4A. |
-| [YouTube MP4 Download](shortcuts/YouTube%20MP4%20Download.shortcut?raw=1) | Save a compatible MP4 with sound. |
-| [Instagram Media Download](shortcuts/Instagram%20Media%20Download.shortcut?raw=1) | Save a reel, post, carousel, or available story or highlight. Share a profile link for its photo. |
-| [Reddit Media Download](shortcuts/Reddit%20Media%20Download.shortcut?raw=1) | Save video, images, or a gallery from a Reddit post. |
-| [X Video Download](shortcuts/X%20Video%20Download.shortcut?raw=1) | Save media from a post on X. A numbered video link selects that clip. |
-| [TikTok Media Download](shortcuts/TikTok%20Media%20Download.shortcut?raw=1) | Save a TikTok video or photo slideshow. |
-| [Threads Media Download](shortcuts/Threads%20Media%20Download.shortcut?raw=1) | Save media attached to a Threads post. |
-| [Safari Media Download](shortcuts/Safari%20Media%20Download.shortcut?raw=1) | Retry from a signed-in Safari page when it exposes media for Reddit, Instagram, Threads, TikTok, or X. |
+1. Tap a link above on your iPhone. Open the file and tap **Add Shortcut**.
+2. Copy a post or video link, then tap the shortcut in **Shortcuts**.
+3. If asked, choose **On My iPhone → Downloads** in a-Shell and allow saving to Photos.
 
-For a sign-in prompt, open the same post in Safari, sign in, then tap **Share → Safari Media Download**. Enable **Allow Running Scripts** in Shortcuts settings once. The helper uses media exposed by the page. Some fallback lookups send the selected post link, ID, or profile handle to FxEmbed, Stories Download, Selzee, or ReditGrab. Save media you have permission to keep.
+Edit **Download location** to change the destination. Leave it blank to choose each time.
+
+**Need to sign in?** For Instagram, Reddit, TikTok, Threads or X, add [Safari Media Download](shortcuts/Safari%20Media%20Download.shortcut?raw=1). Keep the original names so the helper can find each shortcut. Enable **Allow Running Scripts** in Shortcuts settings. Sign in, open the post in Safari and tap **Share → Safari Media Download**.
+
+Only save media you have permission to keep. Some lookups send the post link, ID or profile handle to FxEmbed, Stories Download, Selzee or ReditGrab.
