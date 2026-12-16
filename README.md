@@ -1,10 +1,14 @@
-# iPhone Media Download Shortcuts
+<p align="center">
+  <img src="assets/shortcuts.png" width="72" alt="">
+</p>
 
-<img src="assets/shortcuts.png" width="64" align="right" alt="">
+<h1 align="center">iPhone Media Download Shortcuts</h1>
+
+<p align="center">
+  Requires <strong>iOS 27+</strong> and <a href="https://apps.apple.com/us/app/a-shell/id1473805438"><strong>a-Shell 2.4.0+</strong></a> (full version only).
+</p>
 
 Copy a link and tap a shortcut to save pictures and videos to **Photos**. For audio only, choose **YouTube M4A**. Your track goes to **Files → On My iPhone → Downloads**.
-
-Requires **iOS 27+** and **[a-Shell 2.4.0+](https://apps.apple.com/us/app/a-shell/id1473805438)** (full version only).
 
 | Get the shortcut | What you can save |
 | :--- | :--- |
